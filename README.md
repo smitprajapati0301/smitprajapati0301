@@ -70,6 +70,13 @@ Git | GitHub | Firebase Hosting
 - 🥈 **TIC TAC TOE 2024**, DA-IICT  
 
 ---
+## 🧠 LeetCode Stats
+
+<p align="center">
+  <a href="https://leetcode.com/u/smitprajapati0301/" target="_blank">
+    <img src="https://leetcard.jacoblin.cool/smitprajapati0301?theme=dark&font=Baloo&ext=heatmap" />
+  </a>
+</p>
 
 ---
 
